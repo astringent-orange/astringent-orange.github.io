@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "id": "df87c6a8-6cbf-4568-9de5-f2fc6975abf1",
+  "id": "c40cddfa-f735-452b-b9d5-01c99ee81016",
   "site": {
     "old": 203,
     "checkpoint": 0
@@ -175,6 +175,10 @@
       "checkpoint": 0
     },
     "/2026/10/28/DAgger-理论学习": {
+      "old": 0,
+      "checkpoint": 0
+    },
+    "/2026/11/26/Habitat的Slide与Block模式": {
       "old": 0,
       "checkpoint": 0
     }
